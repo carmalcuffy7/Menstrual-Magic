@@ -1,0 +1,77 @@
+- [x] Upgrade project to full-stack with backend server and database
+- [x] Install TOTP dependencies (otpauth, qrcode)
+- [x] Create admin_totp database table for storing TOTP secrets
+- [x] Implement backend TOTP routes (setup, verify, checkSession, logout, reset)
+- [x] Create AdminLogin page with QR code setup and code verification
+- [x] Protect Admin page with TOTP session check and redirect
+- [x] Add admin-login route to App.tsx
+- [x] Product image drag-and-drop upload in admin panel (S3 storage)
+- [x] Backend tRPC route for image upload to S3
+- [x] Replace manual image URL input with file upload UI in admin
+- [x] WhatsApp phone number configuration in admin settings
+- [x] Store WhatsApp number in database
+- [x] Backend tRPC routes for saving/loading WhatsApp settings
+- [x] Admin settings section for WhatsApp number input
+- [x] Update checkout dialog to use configured WhatsApp number
+- [x] Update color theme from sage green/terracotta to red, pink, and gold
+- [x] Update index.css with new color palette
+- [x] Update Home page colors (header, nav, buttons, product cards)
+- [x] Update Admin page colors
+- [x] Update AdminLogin page colors
+- [x] Update CheckoutDialog colors
+- [x] Update CartDrawer colors
+- [x] Update OrderHistory page colors
+- [x] Make product categories customizable from admin panel
+- [x] Create categories database table for persistent storage
+- [x] Create backend tRPC routes for category CRUD
+- [x] Add category management UI in admin panel (add/remove categories)
+- [x] Update product form to use dynamic categories from database
+- [x] Update Home page filters to use dynamic categories
+- [x] Update product cards to display dynamic category labels/colors
+- [x] Add edit button to each product in admin product list
+- [x] Create edit mode/dialog for updating product name, price, description, image, and category
+- [x] Save edited product to localStorage and update product list
+- [x] Support image re-upload during edit via drag-and-drop or URL
+- [x] Fix admin redirect after TOTP verification success
+- [x] Add stock quantity field to Product interface
+- [x] Add stock input to admin product form (add and edit modes)
+- [x] Show stock levels with low stock alerts in admin product list
+- [x] Show out-of-stock badge on storefront product cards
+- [x] Disable Add to Cart button when product is out of stock
+- [x] DEBUG: Admin page not accessible after TOTP verification - fixed cookie sameSite/secure settings
+- [x] Automatically decrement product stock when customer completes checkout
+- [x] Update product stock in localStorage after successful WhatsApp checkout
+- [x] Prevent checkout if any cart item exceeds available stock
+- [x] Show stock validation errors in checkout dialog
+- [x] Add Menstrual Magic logo to website header across all pages (Home, Admin, AdminLogin, OrderHistory)
+- [x] Set logo as favicon
+- [x] Convert receipt from plain text (.txt) to styled PDF format
+- [x] Update receipt subtitle from "Natural Wellness Store" to "Confidence, delivered"
+- [x] Include brand logo in PDF receipt header
+- [x] Style PDF receipt with red/pink/gold brand theme
+- [x] Add customer phone number field to checkout dialog
+- [x] Add pickup/delivery toggle option to checkout dialog
+- [x] Conditionally show/hide address fields based on pickup vs delivery selection
+- [x] Include phone number and delivery method in WhatsApp order message
+- [x] Include phone number and delivery method in order history display
+- [x] Include phone number and delivery method in PDF receipt
+- [x] Show stock quantity on product cards for customers
+- [x] Show low stock / out of stock badges on product cards
+- [x] Add multi-image support to product data model (images array alongside main img)
+- [x] Update admin product form to allow adding/removing multiple images
+- [x] Create image gallery/carousel for customers to view all product images
+- [x] Add product detail modal with full image gallery view
+- [x] Add "Featured" and "New Arrival" badge fields to product data model
+- [x] Add badge toggle checkboxes to admin product form (add/edit)
+- [x] Display badge ribbons on product cards in the storefront
+- [x] Display badges in the product detail modal
+- [x] Show badge indicators in admin product list
+- [ ] Set up Stripe integration for card payments
+- [x] Add payment method selector to checkout dialog (Stripe, Cash on Delivery/Pickup, MoBank Transfer)
+- [ ] Implement Stripe card payment flow in checkout
+- [x] Implement Cash on Delivery/Pickup payment option
+- [x] Implement MoBank Transfer option with account details (account: 100089934, mobile ID: 7672959169)
+- [x] Include payment method in order data model
+- [x] Include payment method in WhatsApp order message
+- [x] Include payment method in order history display
+- [x] Include payment method in PDF receipt
